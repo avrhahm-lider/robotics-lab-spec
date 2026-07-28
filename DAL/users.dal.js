@@ -12,4 +12,4 @@ async function getUser(id) {
     return users.findOne({_id: new ObjectId(id)})
 }
 
-export default {creatUser, getUser}
+export default {creatUser, getUser, ObjectId}
