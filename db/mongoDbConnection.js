@@ -1,5 +1,5 @@
 import {MongoClient, ObjectId} from 'mongodb'
-import dotenv from 'dotenv'
+import dotenv from 'dotenv/config'
 
 const client = new MongoClient(process.env.MONGODB_URI)
 
@@ -12,8 +12,8 @@ try {
     process.exit()
 }
 
-export const db = client.db("roboticsLab")
-
+const db = client.db("roboticsLab")
+export default db
 
 
 
