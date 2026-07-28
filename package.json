@@ -1,0 +1,27 @@
+{
+  "name": "robotics-lab-spec",
+  "version": "1.0.0",
+  "description": "\"# robotics-lab-spec\"",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avrhahm-lider/robotics-lab-spec.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/avrhahm-lider/robotics-lab-spec/issues"
+  },
+  "homepage": "https://github.com/avrhahm-lider/robotics-lab-spec#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.9",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.5.0"
+  }
+}
