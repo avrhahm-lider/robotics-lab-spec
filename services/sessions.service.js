@@ -31,8 +31,8 @@ export async function StudentRegistration(sId, uId) {
 export async function getSession(id) {
     if(!sessionsDal.ObjectId.isValid(id))
         throw createError(400, "invalid id")
-    const user = await sessionsDal.getSession(id)
+    const session = await sessionsDal.getSession(id)
     if (!user)
-        throw createError(404," user not found")
-    return user
+        throw createError(404," session not found")
+    return session
 }
