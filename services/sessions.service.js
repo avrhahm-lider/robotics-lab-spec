@@ -19,6 +19,7 @@ export async function StudentRegistration(sId, uId) {
         throw createError(409, "session is full")
     if(user.labSessionsIds.includes(uId))
         throw createError(400, "user is alrady registered")
+    user.labSessionsIds.push(sId)
     usersDal.updateUser(uId, {labSessionsIds: user.labSessionsIds})
     const sessUpdate = { 
        remainingSpots: --session.remainingSpots,
