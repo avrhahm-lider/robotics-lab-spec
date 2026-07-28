@@ -12,4 +12,7 @@ async function getUser(id) {
     return users.findOne({_id: new ObjectId(id)})
 }
 
-export default {creatUser, getUser, ObjectId}
+async function updateUser(id,update) {
+    return users.updateOne({_id: new ObjectId(id)}, {$set :update})
+}
+export default {updateUser, creatUser, getUser, ObjectId}
